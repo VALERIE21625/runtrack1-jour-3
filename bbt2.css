@@ -1,0 +1,30 @@
+body {background-image: url(soleil.jpg);
+background-repeat: no-repeat;
+background-size: center;
+}
+.nom{
+    color: white;
+    font-size: medium;
+}
+h1{
+    color: burlywood;
+    text-align: center;
+    font-size:  50px; 
+}
+p{
+    color: rgba(7, 31, 83, 0.616);
+}
+
+.pauline {
+    font-size: 45px;
+    color: rgb(26, 179, 89);
+}
+.jean-denis {
+    font-size: 35px;
+    color: rgba(54, 156, 59, 0.719);
+}
+.valerie {
+    font-size: 25px;
+    color: rgba(46, 134, 112, 0.37);
+}
+

@@ -1,0 +1,29 @@
+body {background-image: url(chameau.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.nom{
+    color: white;
+    font-size: large;
+}
+h1{
+    color: burlywood;
+    text-align: center;
+    font-size:  50px; 
+}
+p{
+    color: rgba(121, 111, 16, 0.616);
+}
+
+.pauline {
+    font-size: 45px;
+    color: rgb(97, 38, 38);
+}
+.jean-denis {
+    font-size: 35px;
+    color: rgba(110, 48, 48, 0.719);
+}
+.valerie {
+    font-size: 25px;
+    color: rgba(51, 28, 28, 0.37);
+}
